@@ -1,0 +1,82 @@
+#include <avr/io.h>
+#include "FreeRTOS.h"
+#include "task.h"
+
+#define F_CPU 8000000UL
+
+#define mainLED_TASK_PRIORITY (tskIDLE_PRIORITY+1)
+// #define mainBLUE_LED_TASK_PRIORITY (tskIDLE_PRIORITY+2)
+
+#define LED_PIN PC5
+// #define BLUE_LED_PIN PB1
+
+// #define STACK_SIZE 200
+#define STACK_SIZE 64
+StaticTask_t xTaskBuffer;
+StackType_t xStack[STACK_SIZE];
+// StaticTask_t xTaskBuffer_Blue;
+// StackType_t xStack_Blue[STACK_SIZE];
+
+void vLEDFlashTask(void *pvParms) {
+    // DDRB |= _BV(LED_PIN);
+    DDRC |= _BV(LED_PIN);
+
+    // portTickType xLastWakeTime;
+    // const portTickType xFrequency = 1000;
+    // xLastWakeTime = xTaskGetTickCount();
+
+    for (;;) {
+        // PORTB ^= _BV(LED_PIN);
+        PORTC ^= _BV(LED_PIN);
+        // vTaskDelayUntil(&xLastWakeTime, xFrequency);
+        // vTaskDelayUntil(&xLastWakeTime, pdMS_TO_TICKS(xFrequency));
+        vTaskDelay(pdMS_TO_TICKS(1000));
+    }
+}
+
+// void vBlueLEDFlashTask(void *pvParms) {
+//     DDRB |= _BV(BLUE_LED_PIN);
+//
+//     // for (;;) {
+//     //     for (unsigned char i = 0; i < 3; i++) {
+//     //         PORTB |= _BV(BLUE_LED_PIN);
+//     //         vTaskDelay(pdMS_TO_TICKS(100));
+//     //         PORTB &= ~_BV(BLUE_LED_PIN);
+//     //         vTaskDelay(pdMS_TO_TICKS(100));
+//     //     }
+//     //     vTaskDelay(pdMS_TO_TICKS(1000));
+//     // }
+//     for (;;) {
+//         PORTB ^= _BV(BLUE_LED_PIN);
+//         vTaskDelay(pdMS_TO_TICKS(500));
+//     }
+// }
+
+portSHORT main(void) {
+    // xTaskCreate(vLEDFlashTask, (int8_t *) "LED", configMINIMAL_STACK_SIZE, NULL, mainLED_TASK_PRIORITY, NULL);
+
+    xTaskCreateStatic(
+        vLEDFlashTask, // fixme
+        (int8_t *) "LED",
+        STACK_SIZE,
+        NULL,
+        mainLED_TASK_PRIORITY,
+        xStack,
+        &xTaskBuffer
+    );
+
+    // xTaskCreateStatic(
+    //     vBlueLEDFlashTask, // fixme
+    //     (int8_t *) "BLED",
+    //     STACK_SIZE,
+    //     NULL,
+    //     mainLED_TASK_PRIORITY,
+    //     xStack_Blue,
+    //     &xTaskBuffer_Blue
+    // );
+
+
+    vTaskStartScheduler();
+
+    return 0;
+}

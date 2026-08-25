@@ -1,0 +1,96 @@
+FQBN: MiniCore:avr:328:clock=8MHz_internal,BOD=disabled
+Using board '328' from platform in folder: C:\Users\CryosArtic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.3
+Using core 'MCUdude_corefiles' from platform in folder: C:\Users\CryosArtic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.3
+
+Detecting libraries used...
+C:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7/bin/avr-g++ -c -g -Os -DNDEBUG -std=gnu++17 -fpermissive -fno-exceptions -ffunction-sections -fdata-sections -fno-threadsafe-statics -w -x c++ -E -CC -mmcu=atmega328p -DF_CPU=8000000L -DARDUINO=10607 -DARDUINO_AVR_ATmega328 -DARDUINO_ARCH_AVR -Wextra -flto -g -IC:\Users\CryosArtic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.3\cores\MCUdude_corefiles -IC:\Users\CryosArtic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.3\variants\standard C:\Users\CryosArtic\AppData\Local\arduino\sketches\A08B67B928F9DCB6BA7C3CE54E191272\sketch\pinMode_and_digital_write.ino.cpp.merged -o nul -MMD -MF C:\Users\CryosArtic\AppData\Local\arduino\sketches\A08B67B928F9DCB6BA7C3CE54E191272\sketch\pinMode_and_digital_write.ino.cpp.merged.libsdetect.d
+Generating function prototypes...
+C:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7/bin/avr-g++ -c -g -Os -DNDEBUG -std=gnu++17 -fpermissive -fno-exceptions -ffunction-sections -fdata-sections -fno-threadsafe-statics -w -x c++ -E -CC -mmcu=atmega328p -DF_CPU=8000000L -DARDUINO=10607 -DARDUINO_AVR_ATmega328 -DARDUINO_ARCH_AVR -Wextra -flto -g -IC:\Users\CryosArtic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.3\cores\MCUdude_corefiles -IC:\Users\CryosArtic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.3\variants\standard C:\Users\CryosArtic\AppData\Local\arduino\sketches\A08B67B928F9DCB6BA7C3CE54E191272\sketch\pinMode_and_digital_write.ino.cpp.merged -o C:\Users\CryosArtic\AppData\Local\Temp\1916179650\sketch_merged.cpp
+C:\Users\CryosArtic\AppData\Local\Arduino15\packages\builtin\tools\ctags\5.8-arduino11/ctags -u --language-force=c++ -f - --c++-kinds=svpf --fields=KSTtzns --line-directives C:\Users\CryosArtic\AppData\Local\Temp\1916179650\sketch_merged.cpp
+
+Compiling sketch...
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++" -c -g -Os -DNDEBUG -w -std=gnu++17 -fpermissive -fno-exceptions -ffunction-sections -fdata-sections -fno-threadsafe-statics -MMD -mmcu=atmega328p -DF_CPU=8000000L -DARDUINO=10607 -DARDUINO_AVR_ATmega328 -DARDUINO_ARCH_AVR -Wextra -flto -g "-IC:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\MiniCore\\hardware\\avr\\3.1.3\\cores\\MCUdude_corefiles" "-IC:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\MiniCore\\hardware\\avr\\3.1.3\\variants\\standard" "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272\\sketch\\pinMode_and_digital_write.ino.cpp" -o "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272\\sketch\\pinMode_and_digital_write.ino.cpp.o"
+Compiling libraries...
+Compiling core...
+Using precompiled core: C:\Users\CryosArtic\AppData\Local\arduino\cores\9bc449ffd2ff6f06be64e939079af818\core.a
+Linking everything together...
+
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -w -Os -DNDEBUG -Wl,--gc-sections -mmcu=atmega328p -w -flto -g -o "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/pinMode_and_digital_write.ino.elf" "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272\\sketch\\pinMode_and_digital_write.ino.cpp.o" "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/..\\..\\cores\\9bc449ffd2ff6f06be64e939079af818\\core.a" "-LC:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272" -lm
+
+-------
+
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -w -Os -DNDEBUG -Wl,--gc-sections -mmcu=atmega328p -w -flto -g -o "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/pinMode_and_digital_write.ino.elf" "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272\\sketch\\pinMode_and_digital_write.ino.cpp.o" "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/..\\..\\cores\\9bc449ffd2ff6f06be64e939079af818\\core.a" "-LC:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272"
+
+
+===============
+compile: WORKING
+----------------
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/list.c -o list.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/portable/GCC/ATMega328/port.c -o port.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/tasks.c -o tasks.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL main.c -o main.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+link: WORKING
+-------------
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL main.o list.o port.o tasks.o -o main.elf
+
+hex: WORKING
+------------
+/c/Users/CryosArtic/AppData/Local/Arduino15/packages/arduino/tools/avr-gcc/7.3.0-atmel3.6.1-arduino7/bin/avr-objcopy -O ihex main.elf main.hex
+
+
+
+Upload ATmega328P
+-----------------
+"C:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/bin/avrdude" "-CC:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/etc/avrdude.conf" -v -patmega328p -cstk500v1 -PCOM11 -b19200 "-Uflash:w:main.hex:i"
+
+================
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-objcopy" -O ihex -j .eeprom --set-section-flags=.eeprom=alloc,load --no-change-warnings --change-section-lma .eeprom=0 "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/pinMode_and_digital_write.ino.elf" "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/pinMode_and_digital_write.ino.eep"
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-objcopy" -O ihex -R .eeprom "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/pinMode_and_digital_write.ino.elf" "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/pinMode_and_digital_write.ino.hex"
+cmd /C echo. && "C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-objdump" --disassemble --source --line-numbers --demangle --section=.text "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/pinMode_and_digital_write.ino.elf" > "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/pinMode_and_digital_write.ino_atmega328p_8000000L.lst"
+ 
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-size" -A "C:\\Users\\CryosArtic\\AppData\\Local\\arduino\\sketches\\A08B67B928F9DCB6BA7C3CE54E191272/pinMode_and_digital_write.ino.elf"
+Sketch uses 594 bytes (1%) of program storage space. Maximum is 32384 bytes.
+Global variables use 9 bytes (0%) of dynamic memory, leaving 2039 bytes for local variables. Maximum is 2048 bytes.
+
+
+
+// cmd
+rm *.o *.elf *.hex
+
+dir
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/list.c -o list.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/portable/GCC/ATMega328/port.c -o port.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/tasks.c -o tasks.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL main.c -o main.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+dir
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL main.o list.o port.o tasks.o -o main.elf
+
+/c/Users/CryosArtic/AppData/Local/Arduino15/packages/arduino/tools/avr-gcc/7.3.0-atmel3.6.1-arduino7/bin/avr-objcopy -O ihex main.elf main.hex
+
+dir
+
+"C:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/bin/avrdude" "-CC:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/etc/avrdude.conf" -v -patmega328p -cstk500v1 -PCOM11 -b19200 "-Uflash:w:main.hex:i"
+
+
+cmake
+=====
+cmake -S . -B build -G "MinGW Makefiles"
+
+cmake --build build
+
+cmake --build build --target flash
+
+cmake --build . --target clean
+

@@ -1,0 +1,20 @@
+#include <avr/io.h>
+
+#define F_CPU 8000000UL
+
+#define LED_PIN PC5
+
+int main( void ) {
+    volatile unsigned long ul;
+	
+	DDRC |= _BV(LED_PIN);
+
+	for( ;; ) {
+		for( ul = 0; ul < 0xffff; ul++ ) ; // delay
+		
+		PORTC ^= _BV(LED_PIN);
+	}
+
+	return 0;
+}
+

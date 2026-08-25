@@ -1,0 +1,3 @@
+D:/Projects/Electronics/Water Level Detection System/WaterLevelDetectionSystem/cmake-build-debug/CMakeFiles/WaterLevelDetectionSystem.dir
+D:/Projects/Electronics/Water Level Detection System/WaterLevelDetectionSystem/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/Projects/Electronics/Water Level Detection System/WaterLevelDetectionSystem/cmake-build-debug/CMakeFiles/rebuild_cache.dir

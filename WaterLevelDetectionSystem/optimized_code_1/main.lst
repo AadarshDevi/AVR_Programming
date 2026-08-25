@@ -1,0 +1,29 @@
+   1               		.file	"main.c"
+   2               	__SP_H__ = 0x3e
+   3               	__SP_L__ = 0x3d
+   4               	__SREG__ = 0x3f
+   5               	__tmp_reg__ = 0
+   6               	__zero_reg__ = 1
+   7               		.text
+   8               		.section	.text.startup,"ax",@progbits
+   9               	.global	main
+  11               	main:
+  12               	/* prologue: function */
+  13               	/* frame size = 0 */
+  14               	/* stack size = 0 */
+  15               	.L__stack_usage = 0
+  16 0000 85E0      		ldi r24,lo8(5)
+  17 0002 90E0      		ldi r25,0
+  18               	/* epilogue start */
+  19 0004 0895      		ret
+  21               		.ident	"GCC: (GNU) 7.3.0"
+DEFINED SYMBOLS
+                            *ABS*:00000000 main.c
+C:\Users\CRYOSA~1\AppData\Local\Temp\ccKohm6w.s:2      *ABS*:0000003e __SP_H__
+C:\Users\CRYOSA~1\AppData\Local\Temp\ccKohm6w.s:3      *ABS*:0000003d __SP_L__
+C:\Users\CRYOSA~1\AppData\Local\Temp\ccKohm6w.s:4      *ABS*:0000003f __SREG__
+C:\Users\CRYOSA~1\AppData\Local\Temp\ccKohm6w.s:5      *ABS*:00000000 __tmp_reg__
+C:\Users\CRYOSA~1\AppData\Local\Temp\ccKohm6w.s:6      *ABS*:00000001 __zero_reg__
+C:\Users\CRYOSA~1\AppData\Local\Temp\ccKohm6w.s:11     .text.startup:00000000 main
+
+NO UNDEFINED SYMBOLS

@@ -1,0 +1,48 @@
+
+===============
+compile: WORKING
+----------------
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/list.c -o list.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/portable/GCC/ATMega328/port.c -o port.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/tasks.c -o tasks.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL main.c -o main.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+link: WORKING
+-------------
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL main.o list.o port.o tasks.o -o main.elf
+
+hex: WORKING
+------------
+/c/Users/CryosArtic/AppData/Local/Arduino15/packages/arduino/tools/avr-gcc/7.3.0-atmel3.6.1-arduino7/bin/avr-objcopy -O ihex main.elf main.hex
+
+Upload ATmega328P
+-----------------
+"C:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/bin/avrdude" "-CC:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/etc/avrdude.conf" -v -patmega328p -cstk500v1 -PCOM11 -b19200 "-Uflash:w:main.hex:i"
+
+================
+
+// cmd
+rm *.o *.elf *.hex
+
+dir
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/list.c -o list.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/portable/GCC/ATMega328/port.c -o port.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL ./FreeRTOS/Source/tasks.c -o tasks.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -c -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL main.c -o main.o -I"FreeRTOS\\Source\\include" -I"." -I"FreeRTOS\\Source\\portable\\GCC\\ATMega328"
+
+dir
+
+"C:\\Users\\CryosArtic\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-gcc" -w -Os -fuse-linker-plugin -Wl,--gc-sections -mmcu=atmega328p -DF_CPU=8000000UL main.o list.o port.o tasks.o -o main.elf
+
+/c/Users/CryosArtic/AppData/Local/Arduino15/packages/arduino/tools/avr-gcc/7.3.0-atmel3.6.1-arduino7/bin/avr-objcopy -O ihex main.elf main.hex
+
+dir
+
+"C:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/bin/avrdude" "-CC:\Users\CryosArtic\AppData\Local\Arduino15\packages\arduino\tools\avrdude\8.0.0-arduino1/etc/avrdude.conf" -v -patmega328p -cstk500v1 -PCOM11 -b19200 "-Uflash:w:main.hex:i"

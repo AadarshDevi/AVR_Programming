@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/Projects/Electronics/Water Level Detection System/WaterLevelDetectionSystem/cmake-build-debug",
+  "command": "C:\\Users\\CryosArtic\\AppData\\Local\\Programs\\CLion\\bin\\mingw\\bin\\gcc.exe -I\"D:/Projects/Electronics/Water Level Detection System/WaterLevelDetectionSystem/.\" -IC:/Users/CryosArtic/AppData/Local/Arduino15/packages/arduino/tools/avr-gcc/7.3.0-atmel3.6.1-arduino7/avr/include -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\WaterLevelDetectionSystem.dir\\main.c.obj -c \"D:\\Projects\\Electronics\\Water Level Detection System\\WaterLevelDetectionSystem\\main.c\"",
+  "file": "D:/Projects/Electronics/Water Level Detection System/WaterLevelDetectionSystem/main.c",
+  "output": "D:/Projects/Electronics/Water Level Detection System/WaterLevelDetectionSystem/cmake-build-debug/CMakeFiles/WaterLevelDetectionSystem.dir/main.c.obj"
+}
+]
